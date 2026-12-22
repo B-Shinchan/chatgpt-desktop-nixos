@@ -52,12 +52,12 @@
 
 stdenv.mkDerivation (finalAttrs: {
   pname = "chatgpt-desktop";
-  version = "26.1215.41732";
+  version = "26.1215.61830";
 
   src = fetchurl {
     name = "chatgpt_amd64.deb";
     url = "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_${finalAttrs.version}_amd64.deb";
-    hash = "sha256-NfSQx8zEgijzQHjR8iYUnNdoswbCAV2OBTixEQEEG6E=";
+    hash = "sha256-Dt/4UNqI9ByNST8t111NsMh/lny3oqLFLxtXX/Hs+vw=";
   };
 
   nativeBuildInputs = [
